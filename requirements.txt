@@ -1,0 +1,15 @@
+# Install CUDA 12.1 build first:
+# python -m pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+torchvision==0.20.1
+numpy==1.26.4
+opencv-python==4.10.0.84
+scikit-learn==1.5.2
+pandas==2.2.3
+matplotlib==3.9.2
+seaborn==0.13.2
+grad-cam==1.5.4
+gradio==4.44.1
+pillow==10.4.0
+tqdm==4.66.5
+pyyaml

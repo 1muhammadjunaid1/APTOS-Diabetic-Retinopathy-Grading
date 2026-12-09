@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name":"Run all","type":"debugpy","request":"launch","program":"${workspaceFolder}/run_all.py","cwd":"${workspaceFolder}"},
+    {"name":"Explore","type":"debugpy","request":"launch","program":"${workspaceFolder}/scripts/01_explore_and_preprocess.py","cwd":"${workspaceFolder}"},
+    {"name":"Splits","type":"debugpy","request":"launch","program":"${workspaceFolder}/scripts/02_make_splits.py","cwd":"${workspaceFolder}"},
+    {"name":"Baseline","type":"debugpy","request":"launch","program":"${workspaceFolder}/scripts/03_exp1_baseline.py","cwd":"${workspaceFolder}"},
+    {"name":"Optimizers","type":"debugpy","request":"launch","program":"${workspaceFolder}/scripts/04_exp2_optimizers.py","cwd":"${workspaceFolder}"},
+    {"name":"GPU CPU","type":"debugpy","request":"launch","program":"${workspaceFolder}/scripts/05_exp3_gpu_vs_cpu.py","cwd":"${workspaceFolder}"},
+    {"name":"Architectures","type":"debugpy","request":"launch","program":"${workspaceFolder}/scripts/06_exp4_architecture_comparison.py","cwd":"${workspaceFolder}"},
+    {"name":"Generalization","type":"debugpy","request":"launch","program":"${workspaceFolder}/scripts/07_exp5_generalization.py","cwd":"${workspaceFolder}"},
+    {"name":"Ordinal","type":"debugpy","request":"launch","program":"${workspaceFolder}/scripts/08_improvement_ordinal_regression.py","cwd":"${workspaceFolder}"},
+    {"name":"GradCAM","type":"debugpy","request":"launch","program":"${workspaceFolder}/scripts/09_gradcam_samples.py","cwd":"${workspaceFolder}"}
+  ]
+}

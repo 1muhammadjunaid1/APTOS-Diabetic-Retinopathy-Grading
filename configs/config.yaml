@@ -1,0 +1,20 @@
+seed: 42
+paths:
+  raw_csv: data/raw/train.csv
+  raw_images: data/raw/train_images
+  processed: data/processed
+  splits: splits
+  outputs: outputs
+image_size: 256
+convnext_size: 224
+batch_size: 32
+convnext_batch_size: 16
+num_workers: 4
+epochs: 25
+patience: 5
+lr: 0.001
+weight_decay: 0.0001
+amp: true
+model: custom_cnn
+mode: full
+optimizer: adam
