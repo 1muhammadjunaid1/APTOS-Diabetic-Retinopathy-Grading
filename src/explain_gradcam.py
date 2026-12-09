@@ -3,7 +3,7 @@ import cv2, numpy as np, torch
 from pytorch_grad_cam import GradCAM
 from pytorch_grad_cam.utils.image import show_cam_on_image
 from pytorch_grad_cam.utils.model_targets import ClassifierOutputTarget
-from ..models.factory import create_model
+from .model_factory import create_model
 
 def target_layer(model,name):
     if name=='custom_cnn': return model.features[-4]

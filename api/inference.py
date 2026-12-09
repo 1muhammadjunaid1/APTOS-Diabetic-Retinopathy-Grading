@@ -8,13 +8,13 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from data.preprocess import crop_black_border
-from models.factory import create_model
-from utils.params import parameter_counts
+from src.data_preprocess import crop_black_border
+from src.model_factory import create_model
+from src.utils_params import parameter_counts
 from pytorch_grad_cam import GradCAM
 from pytorch_grad_cam.utils.image import show_cam_on_image
 from pytorch_grad_cam.utils.model_targets import ClassifierOutputTarget
-from src.explain.gradcam import target_layer
+from src.explain_gradcam import target_layer
 
 LABELS = ["No DR", "Mild", "Moderate", "Severe", "Proliferative DR"]
 class InferenceService:

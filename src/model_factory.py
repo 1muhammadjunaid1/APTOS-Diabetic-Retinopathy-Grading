@@ -1,5 +1,5 @@
 import torch.nn as nn
-from .custom_cnn import CustomCNN
+from .model_custom_cnn import CustomCNN
 from torchvision.models import resnet18,ResNet18_Weights,efficientnet_b0,EfficientNet_B0_Weights,convnext_tiny,ConvNeXt_Tiny_Weights
 def create_model(name='custom_cnn',classes=5,mode='full',pretrained=True):
     if name=='custom_cnn': model=CustomCNN(classes)

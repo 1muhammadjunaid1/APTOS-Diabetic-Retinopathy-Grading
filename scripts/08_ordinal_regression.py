@@ -1,4 +1,4 @@
 from pathlib import Path
 import sys; sys.path.insert(0,'src')
-from evaluation.plots import ensure
+from src.evaluation_plots import ensure
 if __name__=='__main__': ensure(Path('outputs/figures/08_improvement'))

@@ -1,8 +1,8 @@
 from pathlib import Path
 import argparse, tempfile, cv2, numpy as np, pandas as pd, sys
 sys.path.insert(0,'.')
-from src.data.preprocess import cache_images
-from src.data.splits import make_splits
+from src.data_preprocess import cache_images
+from src.data_splits import make_splits
 from src.pipeline import run_pipeline, train_one, ensure_figures, run_script
 def synthetic(root):
     raw=Path(root)/'data/raw/train_images'; raw.mkdir(parents=True,exist_ok=True); rows=[]

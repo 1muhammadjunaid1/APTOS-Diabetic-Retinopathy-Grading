@@ -1,7 +1,7 @@
 from pathlib import Path
 import sys; sys.path.insert(0,'src')
-from data.preprocess import cache_images
-from evaluation.plots import ensure
+from src.data_preprocess import cache_images
+from src.evaluation_plots import ensure
 import pandas as pd
 def main(root='.'):
     p=Path(root); csv=p/'data/raw/train.csv'; cache_images(csv,p/'data/raw/train_images',p/'data/processed'); ensure(p/'outputs/figures/01_eda')

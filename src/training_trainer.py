@@ -1,8 +1,8 @@
 from pathlib import Path
 import time, torch
 from torch.utils.data import DataLoader
-from .losses import classification_loss,ordinal_loss
-from ..evaluation.metrics import metrics
+from .training_losses import classification_loss,ordinal_loss
+from .evaluation_metrics import metrics
 class Trainer:
     def __init__(self,model,train_ds,val_ds,device,optimizer,lr,epochs=25,batch_size=32,workers=0,ordinal=False,amp=True,checkpoint='outputs/checkpoints/best.pt'):
         self.model=model.to(device); self.device=device; self.ordinal=ordinal; self.epochs=epochs; self.ckpt=Path(checkpoint); self.ckpt.parent.mkdir(parents=True,exist_ok=True); self.optim=optimizer(model,lr); self.scaler=torch.amp.GradScaler('cuda',enabled=amp and device.type=='cuda'); self.amp=amp and device.type=='cuda'; self.train=DataLoader(train_ds,batch_size=batch_size,shuffle=True,num_workers=workers); self.val=DataLoader(val_ds,batch_size=batch_size); self.loss=ordinal_loss() if ordinal else classification_loss()

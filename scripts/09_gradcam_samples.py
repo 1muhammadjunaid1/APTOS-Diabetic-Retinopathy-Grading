@@ -1,10 +1,10 @@
 from pathlib import Path
 import sys; sys.path.insert(0,'src')
 import pandas as pd, torch
-from data.dataset import DRDataset
-from models.factory import create_model
-from explain.gradcam import save_overlay
-from utils.device import get_device
+from src.data_dataset import DRDataset
+from src.model_factory import create_model
+from src.explain_gradcam import save_overlay
+from src.utils_device import get_device
 def main():
     root=Path('.'); device=get_device(); split=root/'splits/test.csv'
     if not split.exists(): raise FileNotFoundError('Create splits and train models first.')
