@@ -6,9 +6,7 @@ paths:
   splits: splits
   outputs: outputs
 image_size: 256
-convnext_size: 224
 batch_size: 32
-convnext_batch_size: 16
 num_workers: 4
 epochs: 25
 patience: 5

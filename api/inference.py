@@ -60,7 +60,7 @@ class InferenceService:
         arr=cv2.imdecode(np.frombuffer(image_bytes,np.uint8),cv2.IMREAD_COLOR)
         if arr is None: raise ValueError("The uploaded image could not be decoded.")
         rgb=cv2.cvtColor(arr,cv2.COLOR_BGR2RGB); bgr=cv2.cvtColor(rgb,cv2.COLOR_RGB2BGR)
-        cropped=crop_black_border(bgr); size=224 if name=="convnext_tiny" else 256
+        cropped=crop_black_border(bgr); size=256
         resized=cv2.resize(cropped,(size,size),interpolation=cv2.INTER_AREA)
         processed=cv2.addWeighted(resized,4,cv2.GaussianBlur(resized,(0,0),size/30),-4,128)
         rgb=cv2.cvtColor(processed,cv2.COLOR_BGR2RGB)

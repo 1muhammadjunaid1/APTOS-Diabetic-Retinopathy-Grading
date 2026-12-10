@@ -17,7 +17,7 @@ def save_overlay(image_path,out_path,title='Grad-CAM',model=None,model_name='cus
         model=create_model(model_name,pretrained=False)
         ck=Path('outputs/checkpoints')/f'{model_name}.pt'
         model.load_state_dict(torch.load(ck,map_location=device,weights_only=True))
-    model.to(device).eval(); size=224 if model_name=='convnext_tiny' else 256
+    model.to(device).eval(); size=256
     image=cv2.imread(str(image_path))
     if image is None: raise FileNotFoundError(image_path)
     image=cv2.resize(image,(size,size)); rgb=cv2.cvtColor(image,cv2.COLOR_BGR2RGB).astype(np.float32)/255
