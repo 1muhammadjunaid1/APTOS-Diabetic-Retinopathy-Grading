@@ -1,0 +1,4 @@
+optimizer,learning_rate,momentum,batch_size,epoch_budget,epochs_completed,best_validation_accuracy,best_accuracy_epoch,final_validation_accuracy,best_validation_qwk,final_validation_qwk,final_train_loss,final_validation_loss,checkpoint
+sgd,0.01,0.0,32,10,10,0.7081967213114754,4,0.6557377049180327,0.7543070668757218,0.632578237527825,0.6631539168654167,0.8754659965390065,outputs\optimizer_checkpoints\sgd\resnet18.pt
+sgd_momentum,0.01,0.9,32,10,10,0.7180327868852459,5,0.6770491803278689,0.8162602477801932,0.7448558515565786,0.7215163498166537,0.8812059750322436,outputs\optimizer_checkpoints\sgd_momentum\resnet18.pt
+adam,0.001,0.0,32,10,10,0.7147540983606557,9,0.7,0.7833019314248719,0.7652287461913816,0.6519458487885756,0.7831812749143506,outputs\optimizer_checkpoints\adam\resnet18.pt

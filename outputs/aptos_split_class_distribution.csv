@@ -1,0 +1,16 @@
+split,diagnosis,0
+test,0,286
+test,1,59
+test,2,161
+test,3,44
+test,4,56
+train,0,1247
+train,1,230
+train,2,663
+train,3,115
+train,4,191
+val,0,272
+val,1,81
+val,2,175
+val,3,34
+val,4,48

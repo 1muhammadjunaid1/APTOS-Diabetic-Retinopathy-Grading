@@ -1,0 +1,2 @@
+model,validation_kappa,test_kappa,thresholds
+custom_cnn_ordinal,0.8141289840595647,0.7897769911504425,"[1.0, 1.5, 2.5, 3.75]"
